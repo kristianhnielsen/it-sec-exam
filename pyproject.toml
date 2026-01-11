@@ -1,0 +1,9 @@
+[project]
+name = "it-sec-exam"
+version = "0.1.0"
+description = "IT Security Exam - Encryption/Decryption utilities"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "cryptography>=44.0.0",
+]
